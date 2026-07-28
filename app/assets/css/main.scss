@@ -1,8 +1,34 @@
 /* ============
    DESIGN TOKENS
 =========== */
-:root{
-      
+:root {
+   // colors
+   --color-white: #ffffff;
+   --color-lotion: #f9fbf8;
+   --color-isabelline: #f0f5ed;
+   --color-gainsboro: #d5e6d4;
+   --color-chinese-silver: #cccccc;
+   --color-asparagus: #466543;
+   --color-kombu: #31472f;
+   --color-moss: #364934;
+   --color-red: #ee3b24;
+   --color-quartz: #4b4b4b;
+   --color-raisin: #020202;
+
+   // font family
+   --font-family-primary: "DM Sans", sans-serif;
+   --font-family-secondary: "Playfair Display", serif;
+
+   /* spacing system (8px based) */
+   --space-xs: 0.5rem;
+   --space-sm: 1rem;
+   --space-md: 1.5rem;
+   --space-lg: 2rem;
+   --space-xl: 3rem;
+   --space-xxl: 4rem;
+
+   // radius system
+   --radius-md: 8px;
 }
 
 /* ============
@@ -17,38 +43,44 @@
 }
 
 html {
-      font-size: 16px;
+   font-size: 16px;
 }
 
 body {
-      font-family: var(--font-family);
-      color: var(--color-text);
-      background-color: var(--color-background);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
+   font-family: var(--font-family-primary);
+   color: var(--color-raisin);
+   background-color: var(--color-white);
+   line-height: 1.6;
+   -webkit-font-smoothing: antialiased;
+   -moz-osx-font-smoothing: grayscale;
 }
 
 a {
-  text-decoration: none;
-  color: inherit;
+   text-decoration: none;
+   color: inherit;
 }
 
-ul, ol {
-  list-style: none;
+ul,
+ol {
+   list-style: none;
 }
-
 
 /* ============
    GLOBAL BASE STYLES
 =========== */
-h1, h2, h3, h4, h5, h6 {
-  line-height: 1.2;
-  margin-bottom: var(--space-md);
-  font-weight: 600;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+   line-height: 1.2;
+   margin-bottom: var(--space-md);
+   font-weight: 600;
+   font-family: var(--font-family-secondary);
 }
 
 img {
-      max-width: 100%;
-      display: block;
+   max-width: 100%;
+   display: block;
 }
