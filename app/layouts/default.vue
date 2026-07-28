@@ -1,3 +1,4 @@
 <template>
+   <AppNavbar />  
    <slot />
 </template>
