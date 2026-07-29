@@ -4,6 +4,7 @@
    flex-direction: column;
    gap: 10px;
    width: 100%;
+   position: relative;
 
    &__label {
       font-size: 18px;
@@ -20,19 +21,33 @@
       font-size: 18px;
       border-radius: var(--radius-md);
    }
+
+   &__icon {
+      position: absolute;
+      top: 50%;
+      right: 20px;
+      transform: translateY(-50%);
+      color: var(--color-raisin);
+   }
 }
 </style>
 
 <template>
    <div class="app-input">
-      <label for="" class="app-input__label">{{ label }}</label>
+      <label v-if="!isSearch" for="" class="app-input__label">{{ label }}</label>
       <input type="text" :placeholder="placeholder" class="app-input__input" />
+
+      <LucideSearch v-if="isSearch" class="app-input__icon" :size="24" />
    </div>
 </template>
 
 <script lang="ts" setup>
 defineProps({
    label: String,
+   isSearch: {
+      type: Boolean,
+      default: false,
+   },
    placeholder: String,
    type: {
       type: String,
