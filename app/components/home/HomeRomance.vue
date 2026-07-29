@@ -1,0 +1,90 @@
+<template>
+   <div class="home-romance">
+      <div class="home-romance__header_wrapper">
+         <h2 class="home-romance__header-title">Romance</h2>
+         <a class="home-romance__header-button">
+            <p>Explore More</p>
+            <LucideArrowRight :size="32" />
+         </a>
+      </div>
+      <div class="home-romance__card-wrapper">
+         <StoryCard
+            :author="{
+               name: 'Author Name',
+               profile_image: 'https://placehold.net/default.png',
+            }"
+            :category="{
+               name: 'Comedy',
+            }"
+            :title="'Gemma'"
+            :content_preview="'GOLDEN Gemma was only five minutes away from her parents hut, but the jungle had already taken on a different personality. It was thicker. The trees had grown taller. The ti plants shaded the green forest a sinister red. There was no doubt about it- the jungle was more dangerous here, and Gemma loved it. As a baby, Gemmas parents had taken her on their expeditions over mountains, deserts, and vast seas. It was exciting, unpredictable, and deeply irresponsible. Now that they had settled down in the tropical rainforest, Gemma had to devise intricate plans just to sneak out for morning adventures.'"
+            :created_at="'12 March 2024'"
+            :cover_image="'https://placehold.net/default.png'"
+         />
+         <StoryCard
+            :author="{
+               name: 'Author Name',
+               profile_image: 'https://placehold.net/default.png',
+            }"
+            :category="{
+               name: 'Comedy',
+            }"
+            :title="'Gemma'"
+            :content_preview="'GOLDEN Gemma was only five minutes away from her parents hut, but the jungle had already taken on a different personality. It was thicker. The trees had grown taller. The ti plants shaded the green forest a sinister red. There was no doubt about it- the jungle was more dangerous here, and Gemma loved it. As a baby, Gemmas parents had taken her on their expeditions over mountains, deserts, and vast seas. It was exciting, unpredictable, and deeply irresponsible. Now that they had settled down in the tropical rainforest, Gemma had to devise intricate plans just to sneak out for morning adventures.'"
+            :created_at="'12 March 2024'"
+            :cover_image="'https://placehold.net/default.png'"
+         />
+         <StoryCard
+            :author="{
+               name: 'Author Name',
+               profile_image: 'https://placehold.net/default.png',
+            }"
+            :category="{
+               name: 'Comedy',
+            }"
+            :title="'Gemma'"
+            :content_preview="'GOLDEN Gemma was only five minutes away from her parents hut, but the jungle had already taken on a different personality. It was thicker. The trees had grown taller. The ti plants shaded the green forest a sinister red. There was no doubt about it- the jungle was more dangerous here, and Gemma loved it. As a baby, Gemmas parents had taken her on their expeditions over mountains, deserts, and vast seas. It was exciting, unpredictable, and deeply irresponsible. Now that they had settled down in the tropical rainforest, Gemma had to devise intricate plans just to sneak out for morning adventures.'"
+            :created_at="'12 March 2024'"
+            :cover_image="'https://placehold.net/default.png'"
+         />
+      </div>
+   </div>
+</template>
+
+<style lang="scss" scoped>
+.home-romance {
+   display: flex;
+   flex-direction: column;
+   gap: 40px;
+   margin: 0 110px;
+   &__header_wrapper {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--color-chinese-silver);
+      padding-bottom: 40px;
+   }
+   &__header-title {
+      font-size: 44px;
+      font-weight: 600;
+      line-height: 44px;
+   }
+   &__header-button {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 10px;
+      color: var(--color-asparagus);
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 32px;
+   }
+
+   &__card-wrapper {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+   }
+}
+</style>
