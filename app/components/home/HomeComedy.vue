@@ -29,17 +29,6 @@
       line-height: 32px;
    }
 }
-
-swiper-slide {
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   font-size: 18px;
-   height: 20vh;
-   font-size: 4rem;
-   font-weight: bold;
-   font-family: "Roboto", sans-serif;
-}
 </style>
 
 <template>
@@ -53,12 +42,22 @@ swiper-slide {
       </div>
       <div class="home-comedy__slider-wrapper">
          <ClientOnly>
-            <swiper-container :slides-per-view="3" :space-between="30" :loop="true" :autoplay-delay="3000" :autoplay-disable-on-interaction="false" :pagination="true" pagination-clickable="true">
+            <swiper-container :slides-per-view="3.25" :space-between="30" :loop="true" :autoplay-delay="3000">
                <!-- Looping dummy data untuk melihat hasilnya -->
                <swiper-slide v-for="i in 5" :key="i">
-                  <div style="height: 200px; width: 100%; background-color: var(--color-gainsboro); display: flex; align-items: center; justify-content: center; border-radius: 12px; font-size: 24px; font-weight: bold">
-                     Slide Comedy {{ i }}
-                  </div>
+                  <StoryCard
+                     :author="{
+                        name: 'Author Name',
+                        profile_image: 'https://placehold.net/default.png',
+                     }"
+                     :category="{
+                        name: 'Comedy',
+                     }"
+                     :title="'Gemma'"
+                     :content_preview="'GOLDEN Gemma was only five minutes away from her parents hut, but the jungle had already taken on a different personality. It was thicker. The trees had grown taller. The ti plants shaded the green forest a sinister red. There was no doubt about it- the jungle was more dangerous here, and Gemma loved it. As a baby, Gemmas parents had taken her on their expeditions over mountains, deserts, and vast seas. It was exciting, unpredictable, and deeply irresponsible. Now that they had settled down in the tropical rainforest, Gemma had to devise intricate plans just to sneak out for morning adventures.'"
+                     :created_at="'12 March 2024'"
+                     :cover_image="'https://placehold.net/default.png'"
+                  />
                </swiper-slide>
             </swiper-container>
          </ClientOnly>
