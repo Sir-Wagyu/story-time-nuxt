@@ -61,7 +61,7 @@
    </button>
 </template>
 
-<script lang="tsx" setup>
+<script lang="ts" setup>
 defineProps({
    label: String,
    outlined: Boolean,

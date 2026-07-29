@@ -1,6 +1,5 @@
 <template>
-   <h1>This is Home Page</h1>
-   <NuxtLink to="/stories">Stories</NuxtLink>
+   <HomeHero />
 </template>
 
 <script lang="ts" setup>

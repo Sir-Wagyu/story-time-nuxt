@@ -30,6 +30,4 @@
    </div>
 </template>
 
-<script lang="ts" setup>
-import AppButton from "./AppButton.vue";
-</script>
+<script lang="ts" setup></script>
