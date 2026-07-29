@@ -14,6 +14,7 @@ defineProps({
 const show = ref(false);
 const selectedValue = ref("");
 const selectedLabel = ref("");
+const dropdownRef = ref<HTMLElement | null>(null);
 
 const selectedOption = (option: string) => {
    selectedValue.value = option;
@@ -21,14 +22,27 @@ const selectedOption = (option: string) => {
    show.value = false;
 };
 
+const handleClickOutside = (event: MouseEvent) => {
+   if (dropdownRef.value && !event.composedPath().includes(dropdownRef.value)) {
+      show.value = false;
+   }
+};
+
+onMounted(() => {
+   document.addEventListener("click", handleClickOutside);
+});
+
+onUnmounted(() => {
+   document.removeEventListener("click", handleClickOutside);
+});
+
 defineEmits(["update:modelValue"]);
 </script>
 
 <template>
-   <div class="app-dropdown">
+   <div class="app-dropdown" ref="dropdownRef">
       <p class="app-dropdown__label">{{ label }}</p>
       <button class="app-dropdown__selected-dropdown" @click="show = !show">
-         <!-- should be selected items -->
          {{ selectedLabel || "placeholder" }}
          <LucideChevronDown :size="24" class="app-dropdown__chevron" :class="{ 'app-dropdown__chevron--open': show }" />
       </button>
