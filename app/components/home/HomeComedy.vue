@@ -1,5 +1,110 @@
 <template>
    <div class="home-comedy">
-      <p>here is Comedy</p>
+      <div class="home-comedy__header_wrapper">
+         <h2 class="home-comedy__header-title">Comedy</h2>
+         <a class="home-comedy__header-button">
+            <p>Explore More</p>
+            <LucideArrowRight :size="32" />
+         </a>
+      </div>
+      <div class="home-comedy__highlight-wrapper">
+         <div class="home-comedy__highlight">
+            <StoryCard
+               size="large"
+               :author="{
+                  name: 'Author Name',
+                  profile_image: 'https://placehold.net/default.png',
+               }"
+               :category="{
+                  name: 'Comedy',
+               }"
+               :title="'Gemma'"
+               :content_preview="'GOLDEN Gemma was only five minutes away from her parents hut, but the jungle had already taken on a different personality. It was thicker. The trees had grown taller. The ti plants shaded the green forest a sinister red. There was no doubt about it- the jungle was more dangerous here, and Gemma loved it. As a baby, Gemmas parents had taken her on their expeditions over mountains, deserts, and vast seas. It was exciting, unpredictable, and deeply irresponsible. Now that they had settled down in the tropical rainforest, Gemma had to devise intricate plans just to sneak out for morning adventures.'"
+               :created_at="'12 March 2024'"
+               :cover_image="'https://placehold.net/default.png'"
+            />
+         </div>
+         <div class="home-comedy__side-card-wrapper">
+            <StoryCard
+               size="small"
+               :author="{
+                  name: 'Author Name',
+                  profile_image: 'https://placehold.net/default.png',
+               }"
+               :category="{
+                  name: 'Comedy',
+               }"
+               :title="'Gemma'"
+               :content_preview="'GOLDEN Gemma was only five minutes away from her parents hut, but the jungle had already taken on a different personality. It was thicker. The trees had grown taller. The ti plants shaded the green forest a sinister red. There was no doubt about it- the jungle was more dangerous here, and Gemma loved it. As a baby, Gemmas parents had taken her on their expeditions over mountains, deserts, and vast seas. It was exciting, unpredictable, and deeply irresponsible. Now that they had settled down in the tropical rainforest, Gemma had to devise intricate plans just to sneak out for morning adventures.'"
+               :created_at="'12 March 2024'"
+               :cover_image="'https://placehold.net/default.png'"
+            />
+            <StoryCard
+               size="small"
+               :author="{
+                  name: 'Author Name',
+                  profile_image: 'https://placehold.net/default.png',
+               }"
+               :category="{
+                  name: 'Comedy',
+               }"
+               :title="'Gemma'"
+               :content_preview="'GOLDEN Gemma was only five minutes away from her parents hut, but the jungle had already taken on a different personality. It was thicker. The trees had grown taller. The ti plants shaded the green forest a sinister red. There was no doubt about it- the jungle was more dangerous here, and Gemma loved it. As a baby, Gemmas parents had taken her on their expeditions over mountains, deserts, and vast seas. It was exciting, unpredictable, and deeply irresponsible. Now that they had settled down in the tropical rainforest, Gemma had to devise intricate plans just to sneak out for morning adventures.'"
+               :created_at="'12 March 2024'"
+               :cover_image="'https://placehold.net/default.png'"
+            />
+         </div>
+      </div>
    </div>
 </template>
+
+<style scoped lang="scss">
+.home-comedy {
+   display: flex;
+   flex-direction: column;
+   gap: 80px;
+   margin: 0 110px;
+
+   &__header_wrapper {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+   }
+
+   &__header-title {
+      font-size: 44px;
+      font-weight: 600;
+      line-height: 58px;
+      filter: drop-shadow(0px 4px 4px #00000040);
+   }
+
+   &__header-button {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 4px;
+
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 32px;
+
+      cursor: pointer;
+   }
+
+   &__highlight-wrapper {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+   }
+
+   &__highlight {
+      grid-column: span 2;
+   }
+   &__side-card-wrapper {
+      grid-column: span 1;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+   }
+}
+</style>

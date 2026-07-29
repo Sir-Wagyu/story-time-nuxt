@@ -25,7 +25,7 @@ defineProps({
 </script>
 
 <template>
-   <div class="card-container">
+   <div :class="['card-container', `card-container--${size}`]">
       <img class="card-container__tumbnail" :src="cover_image || 'https://placehold.net/default.png'" :alt="title" />
       <div class="card-container__content-wrapper">
          <p class="card-container__title">{{ title }}</p>
@@ -50,12 +50,26 @@ defineProps({
    display: flex;
    flex-direction: column;
    gap: 20px;
+
    &__tumbnail {
-      width: 547px;
-      height: 500px;
       object-fit: cover;
       border-radius: 8px;
+      width: 100%;
+      height: 500px;
    }
+   &--large {
+      .card-container__tumbnail {
+         width: 1123px;
+         height: 1066px;
+      }
+   }
+   &--small {
+      .card-container__tumbnail {
+         width: 547px;
+         height: 400px;
+      }
+   }
+
    &__content-wrapper {
       display: flex;
       flex-direction: column;
