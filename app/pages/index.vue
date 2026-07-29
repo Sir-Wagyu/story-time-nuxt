@@ -12,6 +12,7 @@
       <HomeLatest />
       <HomeComedy />
       <HomeRomance />
+      <HomeHorror />
    </div>
 </template>
 
