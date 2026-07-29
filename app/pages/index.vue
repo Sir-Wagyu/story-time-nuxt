@@ -9,6 +9,7 @@
 <template>
    <div class="home">
       <HomeHero />
+      <HomeLatest />
       <HomeComedy />
    </div>
 </template>
