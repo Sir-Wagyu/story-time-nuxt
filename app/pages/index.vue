@@ -1,5 +1,16 @@
+<style lang="scss" scoped>
+.home {
+   display: flex;
+   flex-direction: column;
+   gap: 120px;
+}
+</style>
+
 <template>
-   <HomeHero />
+   <div class="home">
+      <HomeHero />
+      <HomeComedy />
+   </div>
 </template>
 
 <script lang="ts" setup>
