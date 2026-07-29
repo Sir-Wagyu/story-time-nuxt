@@ -1,7 +1,5 @@
 <script setup lang="ts">
 import type { PropType } from "vue";
-const show = ref(false);
-
 defineProps({
    label: {
       type: String,
@@ -13,6 +11,16 @@ defineProps({
    },
 });
 
+const show = ref(false);
+const selectedValue = ref("");
+const selectedLabel = ref("");
+
+const selectedOption = (option: string) => {
+   selectedValue.value = option;
+   selectedLabel.value = option;
+   show.value = false;
+};
+
 defineEmits(["update:modelValue"]);
 </script>
 
@@ -21,12 +29,15 @@ defineEmits(["update:modelValue"]);
       <p class="app-dropdown__label">{{ label }}</p>
       <button class="app-dropdown__selected-dropdown" @click="show = !show">
          <!-- should be selected items -->
-         <p>Selected Option</p>
-         <LucideChevronDown :size="24" />
+         {{ selectedLabel || "placeholder" }}
+         <LucideChevronDown :size="24" class="app-dropdown__chevron" :class="{ 'app-dropdown__chevron--open': show }" />
       </button>
       <div v-if="show" class="app-dropdown__options-wrapper">
-         <div class="app-dropdown__option" v-for="option in options" :key="option">
+         <div class="app-dropdown__option" v-for="option in options" :key="option" @click="selectedOption(option)">
             <input :id="option" type="radio" :name="`dropdown-${label}`" :value="option" hidden />
+
+            <!-- penanda jika option yang terpilih -->
+            <div v-if="option == selectedValue" class="app-dropdown__option-selected"></div>
             <label :for="option">{{ option }}</label>
          </div>
       </div>
@@ -61,6 +72,12 @@ defineEmits(["update:modelValue"]);
       line-height: 32px;
       cursor: pointer;
    }
+   &__chevron {
+      transition: all 0.2s ease-in-out;
+      &--open {
+         transform: rotate(180deg);
+      }
+   }
 
    &__options-wrapper {
       position: absolute;
@@ -74,12 +91,22 @@ defineEmits(["update:modelValue"]);
       min-width: 190px;
    }
    &__option {
+      position: relative;
       display: block;
       padding: 16px 20px;
       font-size: 24px;
       font-weight: 500;
       line-height: 32px;
       cursor: pointer;
+
+      &-selected {
+         position: absolute;
+         width: 3px;
+         height: 100%;
+         background-color: var(--color-asparagus);
+         left: 0;
+         top: 0;
+      }
    }
 }
 </style>
