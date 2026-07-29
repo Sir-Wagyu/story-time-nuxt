@@ -32,7 +32,7 @@ defineProps({
          <p class="card-container__content-preview">{{ content_preview }}</p>
          <div class="card-container__meta-wrapper">
             <div class="card-container__profile-wrapper">
-               <img class="card-container__profile-image" :src="author.profile_image || 'https://placehold.net/default.png'" :alt="author.name" />
+               <img class="card-container__profile-image" :src="author.profile_image || 'https://placehold.net/avatar.svg'" :alt="author.name" />
                <p class="card-container__author-name">{{ author.name }}</p>
             </div>
             <div class="card-container__metas">
