@@ -3,6 +3,7 @@
    display: flex;
    flex-direction: column;
    gap: 120px;
+   margin-bottom: 120px;
 }
 </style>
 
@@ -13,6 +14,7 @@
       <HomeComedy />
       <HomeRomance />
       <HomeHorror />
+      <HomeCategory />
    </div>
 </template>
 
