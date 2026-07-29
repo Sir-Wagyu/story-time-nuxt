@@ -2,13 +2,15 @@
 .latest-story {
    display: flex;
    flex-direction: column;
-   gap: 80px;
+   gap: 40px;
    margin: 0 110px;
 
    &__header_wrapper {
       display: flex;
       flex-direction: row;
       justify-content: space-between;
+        border-bottom: 1px solid var(--color-chinese-silver);
+      padding-bottom: 40px;
    }
 
    &__header-title {
