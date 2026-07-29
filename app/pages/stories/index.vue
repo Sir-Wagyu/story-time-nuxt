@@ -11,12 +11,10 @@
       <div class="stories-page__toolbar-wrapper">
          <div class="stories-page__filters-wrapper">
             <!-- sort by (should be component) -->
-            <div class="">
-               <p>Sort by</p>
-            </div>
+            <AppDropdown label="Sort by" :options="['Latest', 'Oldest']" />
 
             <!-- category (should be component) -->
-            <div></div>
+            <AppDropdown label="Category by" :options="['All Category', 'Romance', 'Horror']" />
          </div>
          <div class="stories-page__search-wrapper">
             <AppInputText :placeholder="'Search Story'" isSearch />
