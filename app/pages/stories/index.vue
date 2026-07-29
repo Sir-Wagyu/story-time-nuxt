@@ -38,18 +38,7 @@
                :cover_image="'https://placehold.net/default.png'"
             />
          </div>
-         <div class="stories-page__pagination-wrapper">
-            <!-- should be component -->
-            <div>
-               <p>Previous</p>
-            </div>
-            <div v-for="i in 5" :key="i">
-               <p>{{ i }}</p>
-            </div>
-            <div>
-               <p>Next</p>
-            </div>
-         </div>
+         <AppPagination />
       </div>
    </div>
 </template>
@@ -104,20 +93,6 @@
       row-gap: 60px;
       column-gap: 30px;
       margin-bottom: 200px;
-   }
-   &__pagination-wrapper {
-      display: flex;
-      flex-direction: row;
-      justify-content: center;
-      align-items: center;
-      gap: 20px;
-   }
-   &__pagination-wrapper > div {
-      padding: 16px 30px;
-      background-color: var(--color-isabelline);
-      border-radius: 8px;
-      font-size: 28px;
-      font-weight: 700;
    }
 }
 </style>
