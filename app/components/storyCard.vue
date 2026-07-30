@@ -91,14 +91,14 @@ defineProps({
       position: relative;
       overflow: hidden;
       border-radius: 8px;
-      width: 547px;
+      width: 100%;
       height: 500px;
    }
 
    &__tumbnail {
-      object-fit: cover;
       width: 100%;
       height: 100%;
+      object-fit: cover;
    }
    &__action-buttons {
       position: absolute;
@@ -109,13 +109,13 @@ defineProps({
       gap: 30px;
    }
    &--large {
-      .card-container__tumbnail {
+      .card-container__tumbnail-container {
          width: 1123px;
          height: 1066px;
       }
    }
    &--small {
-      .card-container__tumbnail {
+      .card-container__tumbnail-container {
          width: 547px;
          height: 400px;
       }
