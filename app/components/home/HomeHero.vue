@@ -6,7 +6,9 @@
    align-items: center;
    gap: 40px;
    width: 1412px;
-   margin: 70px auto 0;
+   padding: 70px 0 0;
+   margin: 0 auto;
+   margin-top: 100px;
    &__content-wrapper {
       display: flex;
       flex-direction: column;
