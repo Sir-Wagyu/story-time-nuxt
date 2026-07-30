@@ -32,8 +32,8 @@
             <img src="/logo.png" alt="" />
          </NuxtLink>
          <div class="container__wrapper__actions">
-            <AppButton label="Register" outlined />
-            <AppButton label="Login" />
+            <AppButton label="Register" outlined as-link url="/register" />
+            <AppButton label="Login" as-link url="/login" />
          </div>
       </div>
    </div>
