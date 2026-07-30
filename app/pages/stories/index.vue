@@ -46,6 +46,7 @@
 <style scoped lang="scss">
 .stories-page {
    padding: 70px 0 200px;
+   margin-top: 100px;
 
    &__header {
       font-size: 44px;
