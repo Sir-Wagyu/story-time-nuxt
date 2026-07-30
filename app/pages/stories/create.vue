@@ -9,8 +9,7 @@
       <form class="create-story__form-container" action="">
          <div class="create-story__form-inputs">
             <AppInputText label="Title" :placeholder="'Enter a story title'" />
-            <!-- should be dropdown component -->
-            <AppInputText label="Category" :placeholder="'Select a category'" />
+            <AppDropdown label="Category" :options="['Romance', 'Horror', 'Comedy']" :form="true" placeholder="select a category" />
             <!-- should be WYSWYG editor -->
             <AppInputText label="Content" :placeholder="'Enter a content here'" />
             <!-- should be image input component -->

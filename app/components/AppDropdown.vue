@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { PropType } from "vue";
-defineProps({
+const props = defineProps({
    label: {
       type: String,
       required: true,
@@ -9,11 +9,23 @@ defineProps({
       type: Array as PropType<string[]>,
       required: true,
    },
+   form: {
+      type: Boolean,
+      default: false,
+   },
+   selectedValue: {
+      type: String,
+      default: null,
+   },
+   placeholder: {
+      type: String,
+      default: "Select an option",
+   },
 });
 
 const show = ref(false);
-const selectedValue = ref("");
-const selectedLabel = ref("");
+const selectedValue = ref(props.selectedValue || "");
+const selectedLabel = ref(props.selectedValue || "");
 const dropdownRef = ref<HTMLElement | null>(null);
 
 const selectedOption = (option: string) => {
@@ -40,12 +52,14 @@ defineEmits(["update:modelValue"]);
 </script>
 
 <template>
-   <div class="app-dropdown" ref="dropdownRef">
-      <p class="app-dropdown__label">{{ label }}</p>
-      <button class="app-dropdown__selected-dropdown" @click="show = !show">
-         {{ selectedLabel || "placeholder" }}
-         <LucideChevronDown :size="24" class="app-dropdown__chevron" :class="{ 'app-dropdown__chevron--open': show }" />
-      </button>
+   <div class="app-dropdown" :class="{ 'app-dropdown--form': form }" ref="dropdownRef">
+      <div class="app-dropdown__container">
+         <p class="app-dropdown__label">{{ label }}</p>
+         <div class="app-dropdown__selected-dropdown" @click="show = !show">
+            {{ selectedLabel || placeholder }}
+            <LucideChevronDown :size="24" class="app-dropdown__chevron" :class="{ 'app-dropdown__chevron--open': show }" />
+         </div>
+      </div>
       <div v-if="show" class="app-dropdown__options-wrapper">
          <div class="app-dropdown__option" v-for="option in options" :key="option" @click="selectedOption(option)">
             <input :id="option" type="radio" :name="`dropdown-${label}`" :value="option" hidden />
@@ -61,11 +75,37 @@ defineEmits(["update:modelValue"]);
 <style scoped lang="scss">
 .app-dropdown {
    position: relative;
-   width: fit-content;
-   display: flex;
-   flex-direction: row;
-   align-items: center;
-   gap: 10px;
+
+   &__container {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 10px;
+      width: fit-content;
+   }
+
+   &--form {
+      .app-dropdown__container {
+         flex-direction: column;
+         align-items: start;
+         gap: 20px;
+         width: 100%;
+      }
+      .app-dropdown__selected-dropdown {
+         width: 100%;
+         border: 1px solid var(--color-chinese-silver);
+         font-size: 18px;
+         color: var(--color-quartz);
+         padding: 24px 30px;
+      }
+      .app-dropdown__options-wrapper {
+         width: 100%;
+         border: 1px solid var(--color-chinese-silver);
+      }
+      .app-dropdown__option {
+         font-size: 18px;
+      }
+   }
 
    &__label {
       font-size: 24px;
@@ -100,6 +140,7 @@ defineEmits(["update:modelValue"]);
       flex-direction: column;
       top: 100%;
       right: 0;
+      z-index: 20;
       width: fit-content;
       border-radius: 8px;
       min-width: 190px;
