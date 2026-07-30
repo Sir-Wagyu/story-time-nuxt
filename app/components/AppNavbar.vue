@@ -1,3 +1,24 @@
+<script lang="ts" setup>
+const isOpen = ref(false);
+</script>
+
+<template>
+   <div class="container">
+      <div class="container__wrapper">
+         <NuxtLink to="/">
+            <img src="/logo.png" alt="" />
+         </NuxtLink>
+         <div class="container__wrapper__actions">
+            <AppButton label="Register" outlined as-link url="/register" />
+            <AppButton label="Login" as-link url="/login" />
+            <AppButton label="Modal" @click="isOpen = true" />
+         </div>
+      </div>
+   </div>
+
+   <AppModal title="Logout" description="Are you sure want to logout?" acceptButton="Logout" :isOpen="isOpen" @cancel="isOpen = false" />
+</template>
+
 <style lang="scss" scoped>
 .container {
    padding-block: 20px;
@@ -24,19 +45,3 @@
    }
 }
 </style>
-
-<template>
-   <div class="container">
-      <div class="container__wrapper">
-         <NuxtLink to="/">
-            <img src="/logo.png" alt="" />
-         </NuxtLink>
-         <div class="container__wrapper__actions">
-            <AppButton label="Register" outlined as-link url="/register" />
-            <AppButton label="Login" as-link url="/login" />
-         </div>
-      </div>
-   </div>
-</template>
-
-<script lang="ts" setup></script>
