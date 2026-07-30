@@ -1,6 +1,8 @@
 <template>
    <div class="auth-layout">
-      <img class="auth-layout__img" src="/logo.png" alt="" />
+      <NuxtLink to="/">
+         <img class="auth-layout__img" src="/logo.png" alt="" />
+      </NuxtLink>
       <slot />
    </div>
 </template>
