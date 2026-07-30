@@ -13,9 +13,7 @@
             <!-- should be WYSWYG editor -->
             <AppInputText label="Content" :placeholder="'Enter a content here'" />
             <!-- should be image input component -->
-            <div class="create-story__form-image">
-               <p>should be image input component here</p>
-            </div>
+            <AppInputImage label="Cover Image" />
          </div>
          <div class="create-story__form-buttons">
             <AppButton label="Cancel" outlined />
