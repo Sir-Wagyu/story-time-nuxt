@@ -31,6 +31,7 @@
                   content_preview="GOLDEN Gemma was only five minutes away from her parents hut, but the jungle had already taken on a different personality."
                   created_at="12 March 2024"
                   cover_image="https://placehold.net/default.png"
+                  dashboard-view
                />
             </div>
 
