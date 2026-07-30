@@ -2,6 +2,13 @@
 .container {
    padding-block: 20px;
    padding-inline: 110px;
+   position: fixed;
+   left: 0;
+   right: 0;
+   top: 0;
+   z-index: 30;
+   background-color: var(--color-white);
+   border-bottom: 1px solid var(--color-quartz);
 
    &__wrapper {
       display: flex;
