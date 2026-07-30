@@ -11,7 +11,6 @@
       font-weight: 400;
       line-height: 24px;
       color: var(--color-kombu);
-      padding-bottom: 20px;
    }
 
    &__input {

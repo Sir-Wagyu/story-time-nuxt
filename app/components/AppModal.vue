@@ -20,35 +20,41 @@ const props = defineProps({
 
 // disable vertical scroll on body html
 watch(() => props.isOpen, (newVal) => {
-   if (newVal) {
-      document.body.style.overflow = "hidden";
-   } else {
-      document.body.style.overflow = ""; 
+   if (import.meta.client) {
+      if (newVal) {
+         document.body.style.overflow = "hidden";
+      } else {
+         document.body.style.overflow = ""; 
+      }
    }
 });
 
 // Pastikan scroll nyala kembali jika komponen modal dihancurkan paksa (unmounted)
 onUnmounted(() => {
-   document.body.style.overflow = "";
+   if (import.meta.client) {
+      document.body.style.overflow = "";
+   }
 });
 
 const emit = defineEmits(["confirm", "cancel"]);
 </script>
 
 <template>
-   <Teleport v-if="isOpen" to="body">
-      <div class="modal-container">
-         <div class="modal-container__content-wrapper">
-            <p class="modal-container__header">{{ title }}</p>
-            <p class="modal-container__description">{{ description }}</p>
+   <ClientOnly>
+      <Teleport v-if="isOpen" to="body">
+         <div class="modal-container">
+            <div class="modal-container__content-wrapper">
+               <p class="modal-container__header">{{ title }}</p>
+               <p class="modal-container__description">{{ description }}</p>
+            </div>
+            <div class="modal-container__button-wrapper">
+               <AppButton :label="textCancel" outlined @click="emit('cancel')" />
+               <AppButton :label="textConfirm" @click="emit('confirm')" />
+            </div>
          </div>
-         <div class="modal-container__button-wrapper">
-            <AppButton :label="textCancel" outlined @click="emit('cancel')" />
-            <AppButton :label="textConfirm" @click="emit('confirm')" />
-         </div>
-      </div>
-      <div v-if="isOpen" class="modal-overlay" @click="emit('cancel')"></div>
-   </Teleport>
+         <div v-if="isOpen" class="modal-overlay" @click="emit('cancel')"></div>
+      </Teleport>
+   </ClientOnly>
 </template>
 
 <style scoped lang="scss">

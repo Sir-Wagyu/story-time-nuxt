@@ -8,7 +8,6 @@
       font-size: 18px;
       font-weight: 400;
       color: var(--color-kombu);
-      padding-bottom: 20px;
    }
    &__wrapper {
       position: relative;

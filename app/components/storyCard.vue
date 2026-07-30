@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import type { PropType } from "vue";
 
+const isOpen = ref(false);
+
 defineProps({
    id: Number,
    title: String,
@@ -30,6 +32,7 @@ defineProps({
 
 <template>
    <div :class="['card-container', `card-container--${size}`]">
+      <AppModal title="Delete Story" description="Are you sure want to delete this story?" acceptButton="Logout" text-confirm="Delete" :isOpen="isOpen" @cancel="isOpen = false" />
       <div class="card-container__tumbnail-container">
          <img class="card-container__tumbnail" :src="cover_image || 'https://placehold.net/default.png'" :alt="title" />
          <div v-if="dashboardView" class="card-container__action-buttons">
@@ -51,7 +54,7 @@ defineProps({
                   />
                </svg>
             </AppButton>
-            <AppButton :rounded="true">
+            <AppButton :rounded="true" @click="isOpen = true">
                <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path
                      fill-rule="evenodd"

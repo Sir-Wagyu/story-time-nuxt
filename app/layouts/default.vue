@@ -2,6 +2,7 @@
    <AppNavbar />
    <slot />
    <AppFooter />
+
 </template>
 
 <style scoped lang="scss">
