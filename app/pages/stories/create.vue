@@ -6,7 +6,7 @@
          <NuxtLink to="/dashboard">
             <LucideArrowLeft class="create-story__back-button" :size="32" />
          </NuxtLink>
-         <h1 class="create-story__title">Create Story Page</h1>
+         <h1 class="create-story__title">Write Story</h1>
       </div>
       <form class="create-story__form-container" action="">
          <div class="create-story__form-inputs">
