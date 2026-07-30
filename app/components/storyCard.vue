@@ -54,7 +54,7 @@ defineProps({
    &__tumbnail {
       object-fit: cover;
       border-radius: 8px;
-      width: 100%;
+      width: 547px;
       height: 500px;
    }
    &--large {
