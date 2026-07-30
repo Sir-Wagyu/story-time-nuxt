@@ -37,10 +37,12 @@
    &__title {
       font-size: 36px;
       font-weight: 700;
+      line-height: 46px;
    }
 
    &__description {
       font-size: 18px;
+      line-height: 27px;
    }
 
    &__actions {
