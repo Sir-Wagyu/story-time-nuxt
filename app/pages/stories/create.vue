@@ -3,7 +3,9 @@
 <template>
    <div class="create-story">
       <div class="create-story__header">
-         <LucideArrowLeft class="create-story__back-button" :size="32" />
+         <NuxtLink to="/dashboard">
+            <LucideArrowLeft class="create-story__back-button" :size="32" />
+         </NuxtLink>
          <h1 class="create-story__title">Create Story Page</h1>
       </div>
       <form class="create-story__form-container" action="">
@@ -16,7 +18,7 @@
             <AppInputImage label="Cover Image" />
          </div>
          <div class="create-story__form-buttons">
-            <AppButton label="Cancel" outlined />
+            <AppButton label="Cancel" outlined :asLink="true" :url="'/dashboard'" />
             <AppButton label="Post Story" />
          </div>
       </form>
