@@ -1,32 +1,32 @@
 <script lang="ts" setup>
-const NuxtLink = resolveComponent('NuxtLink');
+const NuxtLink = resolveComponent("NuxtLink");
 
 defineProps({
    label: String,
    outlined: Boolean,
+   rounded: Boolean,
    disabled: Boolean,
    asLink: {
       type: Boolean,
       default: false,
    },
-   url:String,
+   url: String,
 });
 </script>
 
 <template>
-   <component
-      :is="asLink ? NuxtLink : 'button'"
-      :to="url"
-      class="app-button"
-      :class="{ 'app-button--outlined': outlined }"
-      :disabled="!asLink && disabled"
-   >
-      {{ label }}
+   <component :is="asLink ? NuxtLink : 'button'" :to="url" class="app-button" :class="{ 'app-button--outlined': outlined, 'app-button--rounded': rounded }" :disabled="!asLink && disabled">
+      {{ label || "" }}
+      <slot />
    </component>
 </template>
 
 <style scoped lang="scss">
 .app-button {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
    font-size: 24px;
    font-weight: 500;
    padding-inline: 30px;
@@ -51,6 +51,13 @@ defineProps({
 
    &:disabled {
       background-color: var(--color-moss);
+   }
+
+   &--rounded {
+      border-radius: 100%;
+      width: 65px;
+      height: 65px;
+      padding: 0px !important;
    }
 }
 
