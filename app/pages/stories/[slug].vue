@@ -60,6 +60,7 @@ const slug = route.params.slug;
 
 <style scoped lang="scss">
 .story-detail-page {
+   margin-top: 100px;
    &__breadcrumb-wrapper {
       width: 100%;
       background-color: var(--color-isabelline);
