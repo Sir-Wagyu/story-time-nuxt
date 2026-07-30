@@ -14,5 +14,6 @@
    display: flex;
    flex-direction: column;
    gap: 90px;
+   margin-top: 100px;
 }
 </style>
