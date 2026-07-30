@@ -28,7 +28,9 @@
 <template>
    <div class="container">
       <div class="container__wrapper">
-         <img src="/logo.png" alt="" />
+         <NuxtLink to="/">
+            <img src="/logo.png" alt="" />
+         </NuxtLink>
          <div class="container__wrapper__actions">
             <AppButton label="Register" outlined />
             <AppButton label="Login" />
