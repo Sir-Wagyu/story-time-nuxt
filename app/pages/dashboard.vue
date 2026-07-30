@@ -1,0 +1,18 @@
+<script lang="ts" setup>
+// Dashboard Page
+</script>
+
+<template>
+   <div class="dashboard-page">
+      <DashboardProfile />
+      <DashboardStories />
+   </div>
+</template>
+
+<style scoped lang="scss">
+.dashboard-page {
+   display: flex;
+   flex-direction: column;
+   gap: 90px;
+}
+</style>

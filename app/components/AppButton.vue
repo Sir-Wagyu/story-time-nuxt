@@ -11,6 +11,7 @@
    cursor: pointer;
    width: fit-content;
    transition: all 0.2s ease-in-out;
+   white-space: nowrap;
 
    &:hover {
       background-color: var(--color-kombu);
