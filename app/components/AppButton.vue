@@ -1,3 +1,30 @@
+<script lang="ts" setup>
+const NuxtLink = resolveComponent('NuxtLink');
+
+defineProps({
+   label: String,
+   outlined: Boolean,
+   disabled: Boolean,
+   asLink: {
+      type: Boolean,
+      default: false,
+   },
+   url:String,
+});
+</script>
+
+<template>
+   <component
+      :is="asLink ? NuxtLink : 'button'"
+      :to="url"
+      class="app-button"
+      :class="{ 'app-button--outlined': outlined }"
+      :disabled="!asLink && disabled"
+   >
+      {{ label }}
+   </component>
+</template>
+
 <style scoped lang="scss">
 .app-button {
    font-size: 24px;
@@ -55,17 +82,3 @@
    }
 }
 </style>
-
-<template>
-   <button class="app-button" :class="{ 'app-button--outlined': outlined }" :disabled="disabled">
-      {{ label }}
-   </button>
-</template>
-
-<script lang="ts" setup>
-defineProps({
-   label: String,
-   outlined: Boolean,
-   disabled: Boolean,
-});
-</script>
