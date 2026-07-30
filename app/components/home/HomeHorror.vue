@@ -2,10 +2,10 @@
    <div class="home-horror">
       <div class="home-horror__header_wrapper">
          <h2 class="home-horror__header-title">Horror</h2>
-         <a class="home-horror__header-button">
+         <NuxtLink to="/stories" class="home-horror__header-button">
             <p>Explore More</p>
             <LucideArrowRight :size="32" />
-         </a>
+         </NuxtLink>
       </div>
       <div class="home-horror__highlight-wrapper">
          <div class="home-horror__highlight">

@@ -1,3 +1,16 @@
+<template>
+   <div class="home-hero">
+      <div class="home-hero__content-wrapper">
+         <h1 class="home-hero__title">Welcome to Storytime</h1>
+         <p class="home-hero__desc">The world's most-loved social storytelling platform. Story time connects a global community of 90 million readers and writers through the power of story.</p>
+      </div>
+      <div class="home-hero__search-wrapper">
+         <AppInputText placeholder="Search Story" :isSearch="true" />
+      </div>
+      <img class="home-hero__img" src="/illustration_hero.png" alt="" />
+   </div>
+</template>
+
 <style lang="scss" scoped>
 .home-hero {
    display: flex;
@@ -41,16 +54,3 @@
    }
 }
 </style>
-
-<template>
-   <div class="home-hero">
-      <div class="home-hero__content-wrapper">
-         <h1 class="home-hero__title">Welcome to Storytime</h1>
-         <p class="home-hero__desc">The world's most-loved social storytelling platform. Story time connects a global community of 90 million readers and writers through the power of story.</p>
-      </div>
-      <div class="home-hero__search-wrapper">
-         <AppInputText placeholder="Search Story" :isSearch="true" />
-      </div>
-      <img class="home-hero__img" src="/illustration_hero.png" alt="" />
-   </div>
-</template>

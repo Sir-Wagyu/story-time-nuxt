@@ -2,10 +2,10 @@
    <div class="home-romance">
       <div class="home-romance__header_wrapper">
          <h2 class="home-romance__header-title">Romance</h2>
-         <a class="home-romance__header-button">
+         <NuxtLink to="/stories" class="home-romance__header-button">
             <p>Explore More</p>
             <LucideArrowRight :size="32" />
-         </a>
+         </NuxtLink>
       </div>
       <div class="home-romance__card-wrapper">
          <StoryCard

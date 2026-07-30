@@ -1,46 +1,14 @@
-<style scoped lang="scss">
-.latest-story {
-   display: flex;
-   flex-direction: column;
-   gap: 40px;
-   margin: 0 110px;
 
-   &__header_wrapper {
-      display: flex;
-      flex-direction: row;
-      justify-content: space-between;
-        border-bottom: 1px solid var(--color-chinese-silver);
-      padding-bottom: 40px;
-   }
-
-   &__header-title {
-      font-size: 44px;
-      font-weight: 600;
-      line-height: 58px;
-      filter: drop-shadow(0px 4px 4px #00000040);
-   }
-
-   &__header-button {
-      display: flex;
-      flex-direction: row;
-      align-items: center;
-      gap: 4px;
-
-      font-size: 24px;
-      font-weight: 400;
-      line-height: 32px;
-   }
-}
-</style>
+<script lang="ts" setup></script>
 
 <template>
    <div class="latest-story">
       <div class="latest-story__header_wrapper">
          <h2 class="latest-story__header-title">Latest Story</h2>
-         <div class="latest-story__header-button">
+         <NuxtLink to="/stories" class="latest-story__header-button">
             <p>Explore More</p>
             <LucideArrowRight :size="32" />
-         </div>
+         </NuxtLink>
       </div>
       <div class="latest-story__slider-wrapper">
          <ClientOnly>
@@ -67,4 +35,38 @@
    </div>
 </template>
 
-<script lang="ts" setup></script>
+
+<style scoped lang="scss">
+.latest-story {
+   display: flex;
+   flex-direction: column;
+   gap: 40px;
+   margin: 0 110px;
+
+   &__header_wrapper {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--color-chinese-silver);
+      padding-bottom: 40px;
+   }
+
+   &__header-title {
+      font-size: 44px;
+      font-weight: 600;
+      line-height: 58px;
+      filter: drop-shadow(0px 4px 4px #00000040);
+   }
+
+   &__header-button {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 4px;
+
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 32px;
+   }
+}
+</style>
