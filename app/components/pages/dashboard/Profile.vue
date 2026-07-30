@@ -14,11 +14,11 @@ const isOpen = ref(false);
                <p class="profile__bio">Avid reader and aspiring writer. Lover of mysteries, thrillers, and sci-fi. Coffee enthusiast and nature explorer. Always on the lookout for new stories and adventures.</p>
             </div>
          </div>
-         <AppButton label="Edit Profile" @click="isOpen = true" />
+         <BaseButton label="Edit Profile" @click="isOpen = true" />
       </div>
    </section>
 
-   <AppProfileModal :isOpen="isOpen" @cancel="isOpen = false" />
+   <UiProfileModal :isOpen="isOpen" @cancel="isOpen = false" />
 </template>
 
 <style scoped lang="scss">

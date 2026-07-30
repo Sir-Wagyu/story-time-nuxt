@@ -1,7 +1,7 @@
 <template class="main-container">
-   <AppNavbar />
+   <UiNavbar />
    <slot />
-   <AppFooter />
+   <UiFooter />
 
 </template>
 

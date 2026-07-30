@@ -37,7 +37,7 @@ const slug = route.params.slug;
                <h2 class="story-detail-page__featured-title">Similar Story</h2>
             </div>
             <div class="story-detail-page__card-container">
-               <StoryCard
+               <UiStoryCard
                   v-for="i in 3"
                   :key="i"
                   :author="{

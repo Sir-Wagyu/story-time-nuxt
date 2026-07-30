@@ -45,28 +45,28 @@ const emit = defineEmits(["confirm", "cancel"]);
                   <div>
                      <div class="modal-container__input-image-wrapper">
                         <img class="modal-container__profile-image" src="https://placehold.net/default.png" alt="" />
-                        <AppButton label="Change Picture" outlined />
+                        <BaseButton label="Change Picture" outlined />
                      </div>
                      <div class="modal-container__input-data-wrapper">
-                        <AppInputText label="Name" placeholder="should be user name" />
-                        <AppInputText label="Email" placeholder="should be user email" />
-                        <AppInputText label="About Me" placeholder="should be about text" />
+                        <BaseInputText label="Name" placeholder="should be user name" />
+                        <BaseInputText label="Email" placeholder="should be user email" />
+                        <BaseInputText label="About Me" placeholder="should be about text" />
                      </div>
                   </div>
                   <div>
                      <p class="modal-container__header">Change Password</p>
                      <div class="modal-container__input-password-wrapper">
                         <div class="modal-container__input-data-wrapper">
-                           <AppInputPass label="Old Password" placeholder="should be old password text" />
-                           <AppInputPass label="New Password" placeholder="should be new password text" />
-                           <AppInputPass label="Confirm New Password" placeholder="should be confirm password text" />
+                           <BaseInputPass label="Old Password" placeholder="should be old password text" />
+                           <BaseInputPass label="New Password" placeholder="should be new password text" />
+                           <BaseInputPass label="Confirm New Password" placeholder="should be confirm password text" />
                         </div>
                      </div>
                   </div>
                </div>
                <div class="modal-container__button-wrapper">
-                  <AppButton label="Cancel" outlined @click="emit('cancel')" />
-                  <AppButton label="Update Profile" />
+                  <BaseButton label="Cancel" outlined @click="emit('cancel')" />
+                  <BaseButton label="Update Profile" />
                </div>
             </form>
          </div>

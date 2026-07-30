@@ -8,7 +8,7 @@
          </NuxtLink>
       </div>
       <div class="home-romance__card-wrapper">
-         <StoryCard
+         <UiStoryCard
             :author="{
                name: 'Author Name',
                profile_image: 'https://placehold.net/default.png',
@@ -21,7 +21,7 @@
             :created_at="'12 March 2024'"
             :cover_image="'https://placehold.net/default.png'"
          />
-         <StoryCard
+         <UiStoryCard
             :author="{
                name: 'Author Name',
                profile_image: 'https://placehold.net/default.png',
@@ -34,7 +34,7 @@
             :created_at="'12 March 2024'"
             :cover_image="'https://placehold.net/default.png'"
          />
-         <StoryCard
+         <UiStoryCard
             :author="{
                name: 'Author Name',
                profile_image: 'https://placehold.net/default.png',

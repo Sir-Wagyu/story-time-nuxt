@@ -15,14 +15,14 @@
       <div class="story-section__layout">
          <!-- Left Side -->
          <aside class="story-section__sidebar">
-            <DashboardPromoCard />
+            <PagesDashboardPromoCard />
          </aside>
 
          <!-- Right Side -->
          <main class="story-section__main">
             <!-- Data Dummy untuk Grid Stories -->
             <div class="story-grid">
-               <StoryCard
+               <UiStoryCard
                   v-for="i in 4"
                   :key="i"
                   :author="{ name: 'Iswara', profile_image: 'https://placehold.net/avatar.svg' }"
@@ -37,7 +37,7 @@
 
             <!-- Pagination -->
             <div class="story-section__pagination">
-               <AppPagination />
+               <UiPagination />
             </div>
          </main>
       </div>

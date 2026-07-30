@@ -9,12 +9,12 @@
 
 <template>
    <div class="home">
-      <HomeHero />
-      <HomeLatest />
-      <HomeComedy />
-      <HomeRomance />
-      <HomeHorror />
-      <HomeCategory />
+      <PagesHomeHero />
+      <PagesHomeLatest />
+      <PagesHomeComedy />
+      <PagesHomeRomance />
+      <PagesHomeHorror />
+      <PagesHomeCategory />
    </div>
 </template>
 

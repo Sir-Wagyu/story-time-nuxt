@@ -8,16 +8,16 @@
       </div>
       <form class="edit-story__form-container" action="">
          <div class="edit-story__form-inputs">
-            <AppInputText label="Title" :placeholder="'Enter a story title'" />
-            <AppDropdown label="Category" :options="['Romance', 'Horror', 'Comedy']" :form="true" placeholder="select a category" />
+            <BaseInputText label="Title" :placeholder="'Enter a story title'" />
+            <BaseDropdown label="Category" :options="['Romance', 'Horror', 'Comedy']" :form="true" placeholder="select a category" />
             <!-- should be WYSWYG editor -->
-            <AppInputText label="Content" :placeholder="'Enter a content here'" />
+            <BaseInputText label="Content" :placeholder="'Enter a content here'" />
             <!-- should be image input component -->
-            <AppInputImage label="Cover Image" />
+            <BaseInputImage label="Cover Image" />
          </div>
          <div class="edit-story__form-buttons">
-            <AppButton label="Cancel" outlined :asLink="true" :url="'/dashboard'" />
-            <AppButton label="Update Story" />
+            <BaseButton label="Cancel" outlined :asLink="true" :url="'/dashboard'" />
+            <BaseButton label="Update Story" />
          </div>
       </form>
    </div>

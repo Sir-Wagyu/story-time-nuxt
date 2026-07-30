@@ -1,15 +1,15 @@
 <template>
-   <div class="home-horror">
-      <div class="home-horror__header_wrapper">
-         <h2 class="home-horror__header-title">Horror</h2>
-         <NuxtLink to="/stories" class="home-horror__header-button">
+   <div class="home-comedy">
+      <div class="home-comedy__header_wrapper">
+         <h2 class="home-comedy__header-title">Comedy</h2>
+         <NuxtLink to="/stories" class="home-comedy__header-button">
             <p>Explore More</p>
             <LucideArrowRight :size="32" />
          </NuxtLink>
       </div>
-      <div class="home-horror__highlight-wrapper">
-         <div class="home-horror__highlight">
-            <StoryCard
+      <div class="home-comedy__highlight-wrapper">
+         <div class="home-comedy__highlight">
+            <UiStoryCard
                size="large"
                :author="{
                   name: 'Author Name',
@@ -24,8 +24,8 @@
                :cover_image="'https://placehold.net/default.png'"
             />
          </div>
-         <div class="home-horror__side-card-wrapper">
-            <StoryCard
+         <div class="home-comedy__side-card-wrapper">
+            <UiStoryCard
                size="small"
                :author="{
                   name: 'Author Name',
@@ -39,7 +39,7 @@
                :created_at="'12 March 2024'"
                :cover_image="'https://placehold.net/default.png'"
             />
-            <StoryCard
+            <UiStoryCard
                size="small"
                :author="{
                   name: 'Author Name',
@@ -59,7 +59,7 @@
 </template>
 
 <style scoped lang="scss">
-.home-horror {
+.home-comedy {
    display: flex;
    flex-direction: column;
    gap: 40px;

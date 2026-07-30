@@ -114,14 +114,14 @@
 
             <form class="register-page__form">
                <div class="register-page__inputs">
-                  <AppInputText label="Nama" placeholder="Enter your name" />
-                  <AppInputText label="Email" placeholder="Enter your email" />
-                  <AppInputPass label="Password" placeholder="Enter your chosen password" />
-                  <AppInputPass label="Confirm Password" placeholder="Re-enter your chosen password" />
+                  <BaseInputText label="Nama" placeholder="Enter your name" />
+                  <BaseInputText label="Email" placeholder="Enter your email" />
+                  <BaseInputPass label="Password" placeholder="Enter your chosen password" />
+                  <BaseInputPass label="Confirm Password" placeholder="Re-enter your chosen password" />
                </div>
 
                <div class="register-page__actions">
-                  <AppButton label="Register" />
+                  <BaseButton label="Register" />
                   <p class="register-page__login-link">
                      Already have an account? <NuxtLink to="/login">Login</NuxtLink>
                   </p>

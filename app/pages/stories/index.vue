@@ -11,18 +11,18 @@
       <div class="stories-page__toolbar-wrapper">
          <div class="stories-page__filters-wrapper">
             <!-- sort by (should be component) -->
-            <AppDropdown label="Sort by" :options="['Latest', 'Oldest']" />
+            <BaseDropdown label="Sort by" :options="['Latest', 'Oldest']" />
 
             <!-- category (should be component) -->
-            <AppDropdown label="Category by" :options="['All Category', 'Romance', 'Horror']" />
+            <BaseDropdown label="Category by" :options="['All Category', 'Romance', 'Horror']" />
          </div>
          <div class="stories-page__search-wrapper">
-            <AppInputText :placeholder="'Search Story'" isSearch />
+            <BaseInputText :placeholder="'Search Story'" isSearch />
          </div>
       </div>
       <div class="stories-page__archive-container">
          <div class="stories-page__archive-wrapper">
-            <StoryCard
+            <UiStoryCard
                v-for="i in 12"
                :key="i"
                :author="{
@@ -38,7 +38,7 @@
                :cover_image="'https://placehold.net/default.png'"
             />
          </div>
-         <AppPagination />
+         <UiPagination />
       </div>
    </div>
 </template>

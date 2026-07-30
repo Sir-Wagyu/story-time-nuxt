@@ -15,7 +15,7 @@
             <swiper-container :slides-per-view="3.25" :space-between="30" :loop="true" :autoplay-delay="3000">
                <!-- Looping dummy data untuk melihat hasilnya -->
                <swiper-slide v-for="i in 5" :key="i">
-                  <StoryCard
+                  <UiStoryCard
                      :author="{
                         name: 'Author Name',
                         profile_image: 'https://placehold.net/default.png',

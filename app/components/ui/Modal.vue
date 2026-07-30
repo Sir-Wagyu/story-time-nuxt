@@ -48,8 +48,8 @@ const emit = defineEmits(["confirm", "cancel"]);
                <p class="modal-container__description">{{ description }}</p>
             </div>
             <div class="modal-container__button-wrapper">
-               <AppButton :label="textCancel" outlined @click="emit('cancel')" />
-               <AppButton :label="textConfirm" @click="emit('confirm')" />
+               <BaseButton :label="textCancel" outlined @click="emit('cancel')" />
+               <BaseButton :label="textConfirm" @click="emit('confirm')" />
             </div>
          </div>
          <div v-if="isOpen" class="modal-overlay" @click="emit('cancel')"></div>

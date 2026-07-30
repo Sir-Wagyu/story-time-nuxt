@@ -4,8 +4,8 @@
 
 <template>
    <div class="dashboard-page">
-      <DashboardProfile />
-      <DashboardStories />
+      <PagesDashboardProfile />
+      <PagesDashboardStories />
    </div>
 </template>
 

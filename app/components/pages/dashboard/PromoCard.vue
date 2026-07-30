@@ -10,7 +10,7 @@
       </div>
       <div class="promo-card__actions">
          <NuxtLink to="/stories/create">
-            <AppButton label="Write Story" />
+            <BaseButton label="Write Story" />
          </NuxtLink>
       </div>
    </div>

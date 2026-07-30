@@ -93,12 +93,12 @@
 
             <form class="login-page__form">
                <div class="login-page__inputs">
-                  <AppInputText label="Email" placeholder="Enter your email" />
-                  <AppInputPass label="Password" placeholder="Enter your chosen password" />
+                  <BaseInputText label="Email" placeholder="Enter your email" />
+                  <BaseInputPass label="Password" placeholder="Enter your chosen password" />
                </div>
 
                <div class="login-page__actions">
-                  <AppButton label="Login" />
+                  <BaseButton label="Login" />
                   <p class="login-page__register-link">Don’t have an account? <NuxtLink to="/register">Register</NuxtLink></p>
                </div>
             </form>

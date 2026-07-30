@@ -9,14 +9,14 @@ const isOpen = ref(false);
             <img src="/logo.png" alt="" />
          </NuxtLink>
          <div class="container__wrapper__actions">
-            <AppButton label="Register" outlined as-link url="/register" />
-            <AppButton label="Login" as-link url="/login" />
-            <AppButton label="Modal" @click="isOpen = true" />
+            <BaseButton label="Register" outlined as-link url="/register" />
+            <BaseButton label="Login" as-link url="/login" />
+            <BaseButton label="Modal" @click="isOpen = true" />
          </div>
       </div>
    </div>
 
-   <AppModal title="Logout" description="Are you sure want to logout?" acceptButton="Logout" :isOpen="isOpen" @cancel="isOpen = false" />
+   <UiModal title="Logout" description="Are you sure want to logout?" acceptButton="Logout" :isOpen="isOpen" @cancel="isOpen = false" />
 </template>
 
 <style lang="scss" scoped>

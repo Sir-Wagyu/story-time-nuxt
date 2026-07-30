@@ -32,11 +32,11 @@ defineProps({
 
 <template>
    <div :class="['card-container', `card-container--${size}`]">
-      <AppModal title="Delete Story" description="Are you sure want to delete this story?" acceptButton="Logout" text-confirm="Delete" :isOpen="isOpen" @cancel="isOpen = false" />
+      <UiModal title="Delete Story" description="Are you sure want to delete this story?" acceptButton="Logout" text-confirm="Delete" :isOpen="isOpen" @cancel="isOpen = false" />
       <div class="card-container__tumbnail-container">
          <img class="card-container__tumbnail" :src="cover_image || 'https://placehold.net/default.png'" :alt="title" />
          <div v-if="dashboardView" class="card-container__action-buttons">
-            <AppButton :rounded="true" as-link :url="`/stories/${id}/edit`">
+            <BaseButton :rounded="true" as-link :url="`/stories/${id}/edit`">
                <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path
                      d="M41.3617 31.2888V40.9088C41.3611 42.27 40.8202 43.5752 39.8577 44.5377C38.8952 45.5001 37.59 46.0411 36.2289 46.0417H11.0934C10.4168 46.0414 9.74703 45.9074 9.12243 45.6475C8.49783 45.3875 7.93076 45.0067 7.45379 44.5269C6.97682 44.0472 6.59936 43.4779 6.3431 42.8517C6.08684 42.2256 5.95683 41.555 5.96054 40.8785V15.7712C5.95651 15.0957 6.08659 14.4262 6.34322 13.8013C6.59985 13.1765 6.97794 12.6088 7.45557 12.1312C7.9332 11.6536 8.50088 11.2755 9.12571 11.0188C9.75053 10.7622 10.4201 10.6321 11.0955 10.6362H20.7134"
@@ -53,8 +53,8 @@ defineProps({
                      stroke-linejoin="round"
                   />
                </svg>
-            </AppButton>
-            <AppButton :rounded="true" @click="isOpen = true">
+            </BaseButton>
+            <BaseButton :rounded="true" @click="isOpen = true">
                <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path
                      fill-rule="evenodd"
@@ -63,7 +63,7 @@ defineProps({
                      fill="white"
                   />
                </svg>
-            </AppButton>
+            </BaseButton>
          </div>
       </div>
       <div class="card-container__content-wrapper">
