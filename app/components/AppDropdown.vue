@@ -93,7 +93,7 @@ defineEmits(["update:modelValue"]);
       }
       .app-dropdown__selected-dropdown {
          width: 100%;
-         border: 1px solid var(--color-chinese-silver);
+         border: 2px solid var(--color-chinese-silver);
          font-size: 18px;
          color: var(--color-quartz);
          padding: 24px 30px;
