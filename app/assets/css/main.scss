@@ -75,7 +75,6 @@ h4,
 h5,
 h6 {
    line-height: 1.2;
-   margin-bottom: var(--space-md);
    font-weight: 600;
    font-family: var(--font-family-secondary);
 }
@@ -83,4 +82,13 @@ h6 {
 img {
    max-width: 100%;
    display: block;
+}
+
+button {
+   border: 0;
+   background-color: white;
+}
+
+.hidden {
+   display: none;
 }

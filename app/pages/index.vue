@@ -1,6 +1,21 @@
+<style lang="scss" scoped>
+.home {
+   display: flex;
+   flex-direction: column;
+   gap: 120px;
+   margin-bottom: 120px;
+}
+</style>
+
 <template>
-   <h1>This is Home Page</h1>
-   <NuxtLink to="/stories">Stories</NuxtLink>
+   <div class="home">
+      <PagesHomeHero />
+      <PagesHomeLatest />
+      <PagesHomeComedy />
+      <PagesHomeRomance />
+      <PagesHomeHorror />
+      <PagesHomeCategory />
+   </div>
 </template>
 
 <script lang="ts" setup>
