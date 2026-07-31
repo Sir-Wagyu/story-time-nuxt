@@ -6,7 +6,7 @@ const isOpen = ref(false);
    <div class="container">
       <div class="container__wrapper">
          <NuxtLink to="/">
-            <img src="/logo.png" alt="" />
+            <img class="container__logo-image" src="/logo.png" alt="" />
          </NuxtLink>
          <div class="container__wrapper__actions">
             <BaseButton label="Register" outlined as-link url="/register" />
@@ -36,6 +36,22 @@ const isOpen = ref(false);
       flex-direction: row;
       justify-content: space-between;
       align-items: center;
+   }
+
+   &__logo-image {
+      width: 254px;
+      height: 59px;
+      aspect-ratio: 4.31/1;
+
+      @media (max-width: 768px) {
+         width: 114px;
+         height: auto;
+      }
+
+      @media (max-width: 425px) {
+         width: 78px;
+         height: auto;
+      }
    }
 
    &__wrapper__actions {

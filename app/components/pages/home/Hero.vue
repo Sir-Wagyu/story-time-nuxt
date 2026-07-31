@@ -22,6 +22,15 @@
    padding: 70px 0 0;
    margin: 0 auto;
    margin-top: 100px;
+
+   @media (max-width: 768px) {
+      margin-top: 100px;
+   }
+
+   @media (max-width: 425px) {
+      margin-top: 200px;
+   }
+
    &__content-wrapper {
       display: flex;
       flex-direction: column;
